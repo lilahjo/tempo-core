@@ -146,7 +146,7 @@ uvicorn api.main:app --reload
 |---|---|
 | Lilah Johnson | Backend developer, ML engineer |
 | Thaddeus Willoughby | Project manager |
-| Kaelah Broughton  Nicole Becerra | UI/UX design |
+| Kaelah Broughton / Nicole Becerra | UI/UX design |
 | Courtney Stringer | Product strategy, analytics, monetization |
 
 ---

@@ -110,35 +110,6 @@ tempo/
 └── README.md
 ```
 
----
-
-## Getting started
-
-**Requirements:** Python 3.11+, pip
-
-```bash
-git clone https://github.com/your-username/tempo.git
-cd tempo
-python -m venv venv && source venv/bin/activate
-pip install -r requirements.txt
-```
-
-**Generate the training dataset** (your first TODO):
-```bash
-python -m ml.data_generator
-# Expected output:
-# Dataset: 5,400 rows | disruption rate: ~28%
-# Train: 4,800 | Test: 600
-# Saved to data/synthetic_schedules.parquet
-```
-
-**Run the API:**
-```bash
-uvicorn api.main:app --reload
-# Docs at http://localhost:8000/docs
-```
-
----
 
 ## Team
 

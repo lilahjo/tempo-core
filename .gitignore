@@ -1,0 +1,25 @@
+
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+.env
+
+# Data — never commit raw datasets
+data/
+*.parquet
+*.csv
+
+# ML models — too large for Git
+backend/ml/models/*.pkl
+backend/ml/models/*.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

@@ -12,3 +12,4 @@ shap
 pyarrow
 python-dotenv
 pytest
+figma

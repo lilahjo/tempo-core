@@ -7,6 +7,14 @@ Tempo is an adaptive scheduling application that dynamically adjusts a user's da
 > Built as a model learning project. This repo is simultaneously a working application and a hands-on machine learning curriculum — every model component is scaffolded for learning, not just shipping.
 
 ---
+## A note on AI-assisted development
+
+This project was built with the assistance of large language models (Claude by Anthropic) 
+for code scaffolding, architecture design, and documentation. All code was reviewed, 
+understood, and intentionally implemented by the development team. This project is 
+structured as a learning-oriented capstone — AI was used as a teaching and productivity 
+tool, not a shortcut. Every technical decision in this codebase can be explained and 
+defended by the team that built it.
 
 ## What it does
 

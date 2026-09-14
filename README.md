@@ -125,7 +125,7 @@ tempo/
 |---|---|
 | Lilah Johnson | Backend developer, ML engineer |
 | Thaddeus Willoughby | Project manager |
-| Kaelah Broughton / Nicole Becerra | UI/UX design |
+| Kaelah Broughton / Nicole Becerra/ Ja'Sana Williams | UI/UX design |
 | Courtney Stringer | Product strategy, analytics, monetization |
 
 ---
